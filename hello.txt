@@ -1,3 +1,1 @@
-Hello World
-This is my chance to become a software engineer.
-I am setting up a repository and git using the terminal through vim.
+My name is Segun Daramola. I am a developer in software engineering ecosystem. I am in the beginner level but working to get better at this..
